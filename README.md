@@ -24,8 +24,6 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 
 
-## PROGRAM
-
 ### Name: Dhanush S
 
 ### Register Number: 212225043002
@@ -240,6 +238,7 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
         # Print the word along with its true and predicted labels
         print(f"{word: <15} {true_label: <10} {pred_label}")
 
+
 ```
 
 
@@ -251,10 +250,13 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 ## Loss Vs Epoch Plot
 
-Include your plot here
+<img width="799" height="601" alt="image" src="https://github.com/user-attachments/assets/1d64fda7-3d87-44be-8641-5a6290ff608c" />
+
 
 ### Sample Text Prediction
-Include your sample text prediction here
+<img width="417" height="486" alt="image" src="https://github.com/user-attachments/assets/54c6836a-dd75-47c8-88e0-95cddc17358b" />
 
-## RESULT
-Include your result here
+
+## RESULT:
+Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
+
