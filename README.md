@@ -194,8 +194,8 @@ def evaluate_model(model, test_loader, X_test, y_test):
 train_losses, val_losses = train_model(model, train_loader, test_loader, loss_fn, optimizer, epochs=3)
 evaluate_model(model, test_loader, X_test, y_test)
 
-print('Name: SHYAM S')
-print('Register Number: 212223240156\n')
+print('Name:Dhanush S')
+print('Register Number: 212225043002\n')
 history_df = pd.DataFrame({'loss': train_losses, 'Val_loss':val_losses})
 history_df.plot(title='Loss over Epochs')
 plt.xlabel('Epochs')
@@ -220,8 +220,8 @@ preds = torch.argmax(output, dim=-1).squeeze().cpu().numpy()
 true = y_test[i].numpy()
 
 # Printing user details (Fill in your own information)
-print('Name: BALAJI J')
-print('Register Number: 212224040042\n')
+print('Name: Dhanush S')
+print('Register Number: 212225043002\n')
 
 # Print header for the output table
 print("{:<15} {:<10} {}".format("Word", "True", "Pred"))
